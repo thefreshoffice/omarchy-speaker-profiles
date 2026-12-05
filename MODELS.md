@@ -12,6 +12,7 @@ Generated from the profiles in this repository. Do not edit by hand.
 | [HP HP EliteBook 845 G8 Notebook PC](profiles/hp/hp-elitebook-845-g8-notebook-pc/README.md) | 1 | 52 | not yet |
 | [HP HP OmniBook Ultra Flip Laptop 14-fh0xxx](profiles/hp/hp-omnibook-ultra-flip-laptop-14-fh0xxx/README.md) | 1 | 29 | not yet |
 | [HP Victus by HP 15L Gaming Desktop TG02-0xxx](profiles/hp/victus-by-hp-15l-gaming-desktop-tg02-0xxx/README.md) | 1 | 34 | not yet |
+| [LENOVO 20UES2KW0X](profiles/lenovo/20ues2kw0x/README.md) | 1 | 36 | not yet |
 | [LENOVO 21NXCTO1WW](profiles/lenovo/21nxcto1ww/README.md) | 1 | 41 | not yet |
 | [LENOVO 82Y5](profiles/lenovo/82y5/README.md) | 1 | 71 | [rendered](tunings/lenovo/82y5/README.md) |
 | [Micro-Star International Co., Ltd. MS-7C56](profiles/micro-star-international-co-ltd/ms-7c56/README.md) | 1 | 55 | not yet |

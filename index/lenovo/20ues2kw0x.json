@@ -1,0 +1,45 @@
+{
+ "format": "omarchy-speaker-profiles-index/1",
+ "profiles": [
+  {
+   "created_at": "2026-12-05",
+   "error_after_db": 7.39,
+   "error_before_db": 9.315,
+   "filters": 2,
+   "hardware": {
+    "board_name": "20UES2KW0X",
+    "label": "LENOVO 20UES2KW0X",
+    "product_name": "20UES2KW0X",
+    "product_sku": "LENOVO_MT_20UE_BU_Think_FM_ThinkPad T14 Gen 1",
+    "product_version": "ThinkPad T14 Gen 1",
+    "speaker": "alsa_output.pci-0000_07_00.6.HiFi__Speaker__sink",
+    "sys_vendor": "LENOVO"
+   },
+   "id": "2026-12-05-builtin-34330958b0",
+   "issue": 29,
+   "microphone_kind": "built-in microphone",
+   "name": "LENOVO 20UES2KW0X \u00b7 built-in microphone \u00b7 2026-12-05",
+   "path": "profiles/lenovo/20ues2kw0x/2026-12-05-builtin-34330958b0.json",
+   "plugin_version": "1.3.0",
+   "published_on": "2026-12-05",
+   "score": 36,
+   "score_parts": {
+    "checked": 0.0,
+    "measured_improvement": 0.0,
+    "microphone": 18.0,
+    "predicted_improvement": 3.1,
+    "repeatability": 15.0,
+    "votes": 0.0,
+    "warnings": 0.0
+   },
+   "submitted_by": "seth-wood",
+   "verdict": "warning",
+   "verification": null,
+   "votes": 0
+  }
+ ],
+ "tuning": {
+  "profile": null,
+  "why_not": "the best calibration cannot become one yet: it has not been checked"
+ }
+}

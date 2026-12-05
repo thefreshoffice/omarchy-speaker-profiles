@@ -66,6 +66,14 @@
    "vendor": "hp"
   },
   {
+   "best_score": 36,
+   "label": "LENOVO 20UES2KW0X",
+   "product": "20ues2kw0x",
+   "profiles": 1,
+   "tuning": null,
+   "vendor": "lenovo"
+  },
+  {
    "best_score": 41,
    "label": "LENOVO 21NXCTO1WW",
    "product": "21nxcto1ww",
