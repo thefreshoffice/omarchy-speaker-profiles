@@ -26,6 +26,14 @@
    "vendor": "dell-inc"
   },
   {
+   "best_score": 35,
+   "label": "Framework Laptop 13 (AMD Ryzen 7040Series)",
+   "product": "laptop-13-amd-ryzen-7040series",
+   "profiles": 1,
+   "tuning": null,
+   "vendor": "framework"
+  },
+  {
    "best_score": 49,
    "label": "Framework Laptop 13 (AMD Ryzen AI 300 Series)",
    "product": "laptop-13-amd-ryzen-ai-300-series",
